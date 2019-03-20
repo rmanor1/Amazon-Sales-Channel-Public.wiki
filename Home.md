@@ -6,11 +6,11 @@ _Note: This is not the knowledge base or the FAQ for ASC, those pages can be fou
 
 ***
 
-### Requesting support (Commerce users) 
+## Requesting support (Commerce users) 
 If you're a Magento Commerce user and need support, please raise a ZenDesk support ticket from your Magento account.
 
-### Logging bugs (OS users) 
+## Logging bugs (OS users) 
 asdf
 
-### Leaving feedback (anyone) 
+## Leaving feedback (anyone) 
 asdfasdfasdf

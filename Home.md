@@ -1,13 +1,10 @@
 Welcome to the Amazon-Sales-Channel--Public wiki!
 
-This is an "Issue only" repo for submitting & tracking bugs with the Amazon Sales Channel Magento Extension. 
+This is an "Issue only" repo that allows Merchants or Systems Integrators to log issues & bugs, request new features, or leave feedback on Amazon Sales Channel Magento Extension. 
 
-Please click the issues tab above, and search through existing issues to see if the problem you're experiencing ..........
-or create a new issue to log a bug. 
+**If you're a Magento Commerce user and need support, please raise a ZenDesk ticket from your Magento account. **
 
-
-
+***
 
 
-add template for bug? 
 

@@ -7,5 +7,11 @@ Additionally, anyone is welcome request new features, or leave feedback on Amazo
 
 ***
 
-## Logging feedback/bugs in GitHub (OS users) 
+## Requesting support (Commerce users) 
+Please raise a ZenDesk support ticket from your Magento account.
 
+## Logging bugs (OS users) 
+asdf
+
+## Leaving feedback (anyone) 
+asdfasdfasdf

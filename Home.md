@@ -8,7 +8,7 @@ _Note: This is not the knowledge base or the FAQ for ASC, those pages can be fou
 ***
 
 ## Requesting support (Commerce users) 
-ASC is supported If you're a Magento Commerce user and need support, please raise a ZenDesk support ticket from your Magento account.
+ASC is supported through your standard support agreement. If you're a Magento Commerce user and need support, please raise a ZenDesk support ticket from your Magento account.
 
 ## Logging bugs (OS users) 
 asdf

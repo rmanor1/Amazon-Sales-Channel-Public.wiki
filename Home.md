@@ -1,5 +1,5 @@
 # Welcome to the Amazon Sales Channel (ASC) Public Wiki! 
-This is a public GitHub project that allows Open Source users to log issues & bugs in the extension and keep tabs on the fixes.  
+This is a public GitHub project that allows Open Source users to log issues & bugs in the Amazon Sales Channel (ASC) extension and keep tabs on the fixes.  
 
 Additionally, **anyone** is welcome to use this project to request new features or leave feedback on Amazon Sales Channel Magento Extension. 
 
@@ -8,7 +8,7 @@ _Note: This is not the knowledge base or the FAQ for ASC, those pages can be fou
 ***
 
 ## Requesting support (Commerce users) 
-If you're a Magento Commerce user and need support, please raise a ZenDesk support ticket from your Magento account.
+ASC is supported If you're a Magento Commerce user and need support, please raise a ZenDesk support ticket from your Magento account.
 
 ## Logging bugs (OS users) 
 asdf

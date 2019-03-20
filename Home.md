@@ -5,11 +5,11 @@ Additionally, **anyone** is welcome to use this repo to request new features or 
 
 ***
 
-## Requesting support (Commerce users) 
+### Requesting support (Commerce users) 
 If you're a Magento Commerce user and need support, please raise a ZenDesk support ticket from your Magento account.
 
-## Logging bugs (OS users) 
+### Logging bugs (OS users) 
 asdf
 
-## Leaving feedback (anyone) 
+### Leaving feedback (anyone) 
 asdfasdfasdf
